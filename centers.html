@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment Offices - BookPro</title>
+    <link rel="icon" type="image/png" href="fevicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container" style="justify-content: space-between;">
+                <a href="index.html" class="hero-tag">
+                    <i class="fas fa-fingerprint"></i>
+                    <div class="hero-tag-text">
+                        <span>Fingerprint</span>
+                        <strong>Appointment</strong>
+                    </div>
+                </a>
+                <div class="topbar-right">
+                    <button class="hero-lines" type="button" onclick="toggleHeroPanel()" aria-label="Open quick actions">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <div class="hero-panel" id="heroPanel">
+                        <a href="index.html">Home</a>
+                        <a href="booking.html">Book Now</a>
+                        <a href="#services">Services</a>
+                        <div class="contact-menu">
+                            <a href="#" onclick="showPhonePopup(event)" class="contact-link">Contact <i class="fas fa-chevron-down"></i></a>
+                            <div class="phone-popup" id="phonePopup">
+                                <div class="popup-content">
+                                    <a href="https://wa.me/923338181082" target="_blank" class="phone-link">
+                                        <i class="fab fa-whatsapp"></i> +92 333 8181082
+                                    </a>
+                                    <button class="popup-close" onclick="hidePhonePopup()">
+                                        <i class="fas fa-times"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="centers-header">
+        <h1>Our Appointment Centers</h1>
+        <p>Visit us at any of our convenient locations in Gujranwala</p>
+    </div>
+
+    <main>
+        <div class="section">
+            <div class="card">
+                <div class="icon-circle"><i class="fas fa-map-marker-alt"></i></div>
+                <h3>OFFICE 1</h3>
+                <p>31-C Small industrial Estate-1 near NAVTTC center, Gujranwala</p>
+                <a href="https://maps.app.goo.gl/M4PBpMRiMDvFXYfp9" class="map-btn" target="_blank"><i class="fas fa-map"></i> View on Map</a>
+            </div>
+            <div class="card">
+                <div class="icon-circle"><i class="fas fa-map-marker-alt"></i></div>
+                <h3>OFFICE 2</h3>
+                <p>Near Misbah Diagnostic centre, Gujranwala</p>
+                <a href="https://maps.app.goo.gl/2GPrEK6XChcW7uPu6" class="map-btn" target="_blank"><i class="fas fa-map"></i> View on Map</a>
+            </div>
+            <div class="card">
+                <div class="icon-circle"><i class="fas fa-map-marker-alt"></i></div>
+                <h3>OFFICE 3</h3>
+                <p>Near Royal Diagnostic centre, Gujranwala</p>
+                <a href="https://maps.app.goo.gl/9Y9kzg5ibQ5j1Hpg6" class="map-btn" target="_blank"><i class="fas fa-map"></i> View on Map</a>
+            </div>
+            <div class="card">
+                <div class="icon-circle"><i class="fas fa-map-marker-alt"></i></div>
+                <h3>OFFICE 4</h3>
+                <p>Near Care Pro Diagnostic centre Kings Mall, Gujranwala</p>
+                <a href="https://maps.app.goo.gl/4LgWCYHmXNDPptJo8" class="map-btn" target="_blank"><i class="fas fa-map"></i> View on Map</a>
+            </div>
+            <div class="card">
+                <div class="icon-circle"><i class="fas fa-map-marker-alt"></i></div>
+                <h3>OFFICE 5</h3>
+                <p>Near NM Diagnostic centre, Gujranwala</p>
+                <a href="https://maps.app.goo.gl/9WUnMPao4esh6DT9A" class="map-btn" target="_blank"><i class="fas fa-map"></i> View on Map</a>
+            </div>
+            <div class="card">
+                <div class="icon-circle"><i class="fas fa-map-marker-alt"></i></div>
+                <h3>OFFICE 6</h3>
+                <p>Shaheenabad, Gujranwala</p>
+                <a href="https://maps.app.goo.gl/wAdAGy2nj6iNs1Fa8" class="map-btn" target="_blank"><i class="fas fa-map"></i> View on Map</a>
+            </div>
+        </div>
+    </main>
+
+      <footer class="footer">
+        <div class="service-center-footer">Markaz-e-Khidmat Mutakamal</div>
+        <div class="social-icons">
+            <a href="https://youtube.com/@hameedphotostudio9298?si=P5aayDx3hNtWAXXi"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.facebook.com/share/1ApuWfmQ8s/?mibextid=wwXIfr"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/photohome92?igsh=MTJpOGVwdml5ODFxcg=="><i class="fab fa-instagram"></i></a>
+            <a href="https://maps.app.goo.gl/M4PBpMRiMDvFXYfp9"><i class="fas fa-map-marker-alt"></i></a>
+        </div>
+
+        <div class="container">
+            <p>© Fingerprint Appointment Booking </p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
